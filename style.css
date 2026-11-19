@@ -304,8 +304,8 @@ main {
   width: 100%;
 }
 
-/* No CTA in this block, so the last row shouldn't leave a trailing rule */
-.release-block .event-row:last-child {
+/* A block's final row shouldn't leave a trailing rule under it */
+.event-row:last-child {
   border-bottom: none;
 }
 
