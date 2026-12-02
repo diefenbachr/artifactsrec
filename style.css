@@ -309,6 +309,7 @@ main {
   border-bottom: none;
 }
 
+.release-media img,
 .release-media video {
   width: 100%;
   aspect-ratio: 1 / 1;
