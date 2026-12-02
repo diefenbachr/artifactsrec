@@ -290,7 +290,9 @@ main {
 
 /* Release block mirrors the event block, with the media on the right
    so the two sections balance each other down the page. */
-.release-block {
+/* Separator sits between consecutive blocks, whatever order they're in,
+   so the first block doesn't double up with the hero's bottom rule. */
+.launch-event + .launch-event {
   border-top: 1px solid var(--border);
 }
 
