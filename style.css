@@ -390,6 +390,12 @@ main {
   transition: background 0.2s, color 0.2s;
 }
 
+/* .event-link is authored for anchors; reset UA styling when it's a button */
+button.event-link {
+  background: none;
+  cursor: pointer;
+}
+
 .event-link:hover:not(.disabled) {
   background: var(--fg);
   color: var(--bg);
